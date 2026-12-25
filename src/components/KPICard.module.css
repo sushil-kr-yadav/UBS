@@ -1,0 +1,97 @@
+.card {
+  background-color: var(--color-bg-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-3);
+  height: 100%;
+  transition: transform var(--dur-fast) var(--ease-enter),
+    border-color var(--dur-fast) ease,
+    box-shadow var(--dur-fast) ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card:hover {
+    transform: translateY(-2px);
+    border-color: var(--color-border-strong);
+    box-shadow: var(--shadow-sm);
+  }
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.iconSlot {
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-brand-primary);
+  flex-shrink: 0;
+}
+
+.value {
+  font-family: var(--font-mono);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--color-text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.hint {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+  margin-top: 2px;
+}
+
+.hero {
+  background-color: var(--color-brand-primary-light);
+  border: 1px solid var(--color-border);
+}
+
+.hero .label {
+  color: var(--color-text-secondary);
+}
+
+.hero .iconSlot,
+.hero .value {
+  color: var(--color-brand-primary);
+}
+
+.hero .hint {
+  color: var(--color-text-secondary);
+}
+
+.present .value,
+.present .iconSlot {
+  color: var(--color-present);
+}
+
+.absent .value,
+.absent .iconSlot {
+  color: var(--color-absent);
+}
+
+.leave .value,
+.leave .iconSlot {
+  color: var(--color-leave);
+}
+
+.accent .value {
+  color: var(--color-brand-primary);
+}

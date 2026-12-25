@@ -1,0 +1,220 @@
+:root {
+  /* Light Mode: Gentle Sky Blue & Warm Cream Workspace */
+  --color-bg-frame: #fdfbf7;
+  --color-bg-page: #fdfbf7;
+  --color-bg-surface: #ffffff;
+  --color-bg-subtle: #f5f2eb;
+  --color-bg-container: #ede9df;
+  --color-bg-high: #e5e0d5;
+  --color-bg-highest: #d6d0c4;
+  --color-input-bg: #ffffff;
+
+  /* Gentle Sky Blue Primary & Curved Sidebar */
+  --color-brand-primary: #0369a1;
+  --color-brand-primary-dark: #025583;
+  --color-brand-btn: #0369a1;
+  --color-brand-btn-hover: #025583;
+  --color-brand-primary-sky: #d4ecfc;
+  --color-brand-primary-container: #bae2fa;
+  --color-brand-primary-light: #edf7fe;
+  --color-brand-primary-bright: #0369a1;
+  --color-brand-primary-soft: #0369a1;
+  --color-on-primary-container: #0b192c;
+  --color-brand-primary-border: #bae2fa;
+
+  /* Secondary Teal (Teacher Role Badge) */
+  --color-secondary: #0f766e;
+  --color-secondary-bg: #ccfbf1;
+  --color-secondary-ink: #134e4a;
+  --color-secondary-border: #99f6e4;
+
+  /* Accent Amber */
+  --color-brand-accent: #92400e;
+  --color-brand-accent-gold: #92400e;
+  --color-brand-accent-light: #fef3c7;
+  --color-brand-accent-ink: #78350f;
+  --color-brand-accent-border: #fde68a;
+
+  /* Crisp Hairline Borders */
+  --color-border: #cbd5e1;
+  --color-border-strong: #94a3b8;
+
+  /* Deep Navy Text Hierarchy */
+  --color-text-primary: #0b192c;
+  --color-text-secondary: #334155;
+  --color-text-muted: #64748b;
+  --color-text-on-brand: #ffffff;
+  --color-text-on-brand-muted: #e0f2fe;
+
+  /* Semantic Attendance & Alert Colors (High-Contrast Light Mode) */
+  --color-present: #047857;
+  --color-present-bg: #d1fae5;
+  --color-present-soft: #ecfdf3;
+  --color-present-border: #a7f3d0;
+  --color-present-ink: #064e3b;
+  --color-present-solid: #047857;
+
+  --color-absent: #b91c1c;
+  --color-absent-bg: #fee2e2;
+  --color-absent-soft: #fef2f2;
+  --color-absent-border: #fecaca;
+  --color-absent-ink: #7f1d1d;
+  --color-absent-solid: #b91c1c;
+
+  --color-leave: #92400e;
+  --color-leave-bg: #fef3c7;
+  --color-leave-soft: #fffbeb;
+  --color-leave-border: #fde68a;
+  --color-leave-ink: #78350f;
+  --color-leave-solid: #92400e;
+
+  --color-danger: #b91c1c;
+  --color-danger-bg: #fee2e2;
+  --color-danger-border: #fecaca;
+  --color-danger-ink: #7f1d1d;
+
+  --color-warning: #92400e;
+  --color-warning-bg: #fef3c7;
+  --color-warning-border: #fde68a;
+
+  --color-info: #0369a1;
+  --color-info-bg: #edf7fe;
+  --color-info-border: #bae2fa;
+
+  /* Typography Pairing */
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Spline Sans Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.9375rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.625rem;
+
+  /* Spacing Scale (4px base grid) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+
+  /* Corners */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
+  --radius-shell: 24px;
+
+  /* Backdrop & Soft Shadows */
+  --color-backdrop: rgba(11, 25, 44, 0.45);
+  --shadow-xs: 0 1px 2px rgba(11, 25, 44, 0.05);
+  --shadow-sm: 0 2px 8px rgba(11, 25, 44, 0.08);
+  --shadow-lg: 0 12px 28px rgba(11, 25, 44, 0.14);
+
+  /* Named UI Animation Curves & Durations */
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-move: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-press: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-shake: cubic-bezier(0.36, 0.07, 0.19, 0.97);
+  --dur-press: 120ms;
+  --dur-fast: 150ms;
+  --dur-normal: 220ms;
+  --dur-modal: 240ms;
+  --dur-page: 240ms;
+
+  /* Layout, Motion & Focus */
+  --max-content-width: 1440px;
+  --sidebar-width: 240px;
+  --bottom-nav-height: 62px;
+  --transition-fast: 120ms ease-out;
+  --focus-ring: 0 0 0 3px rgba(3, 105, 161, 0.22);
+}
+
+/* Custom Dark Mode: Midnight Slate & Luminous Sky */
+[data-theme='dark'] {
+  --color-bg-frame: #0b111c;
+  --color-bg-page: #0b111c;
+  --color-bg-surface: #131c2b;
+  --color-bg-subtle: #192436;
+  --color-bg-container: #202e44;
+  --color-bg-high: #273852;
+  --color-bg-highest: #334866;
+  --color-input-bg: #0f1724;
+
+  --color-brand-primary: #38bdf8;
+  --color-brand-primary-dark: #0ea5e9;
+  --color-brand-btn: #0284c7;
+  --color-brand-btn-hover: #0369a1;
+  --color-brand-primary-sky: #102034;
+  --color-brand-primary-container: #1a304d;
+  --color-brand-primary-light: rgba(56, 189, 248, 0.14);
+  --color-brand-primary-bright: #38bdf8;
+  --color-brand-primary-soft: #38bdf8;
+  --color-on-primary-container: #f1f5f9;
+  --color-brand-primary-border: rgba(56, 189, 248, 0.28);
+
+  --color-secondary: #2dd4bf;
+  --color-secondary-bg: rgba(45, 212, 191, 0.14);
+  --color-secondary-ink: #5eead4;
+  --color-secondary-border: rgba(45, 212, 191, 0.3);
+
+  --color-brand-accent: #fbbf24;
+  --color-brand-accent-gold: #fbbf24;
+  --color-brand-accent-light: rgba(245, 158, 11, 0.14);
+  --color-brand-accent-ink: #fcd34d;
+  --color-brand-accent-border: rgba(251, 191, 36, 0.3);
+
+  --color-border: #26354d;
+  --color-border-strong: #3b4f6e;
+
+  --color-text-primary: #f1f5f9;
+  --color-text-secondary: #94a3b8;
+  --color-text-muted: #64748b;
+  --color-text-on-brand: #ffffff;
+  --color-text-on-brand-muted: #bae6fd;
+
+  --color-present: #34d399;
+  --color-present-bg: rgba(16, 185, 129, 0.2);
+  --color-present-soft: rgba(16, 185, 129, 0.14);
+  --color-present-border: rgba(52, 211, 153, 0.32);
+  --color-present-ink: #6ee7b7;
+  --color-present-solid: #059669;
+
+  --color-absent: #f87171;
+  --color-absent-bg: rgba(239, 68, 68, 0.2);
+  --color-absent-soft: rgba(239, 68, 68, 0.14);
+  --color-absent-border: rgba(248, 113, 113, 0.32);
+  --color-absent-ink: #fca5a5;
+  --color-absent-solid: #dc2626;
+
+  --color-leave: #fbbf24;
+  --color-leave-bg: rgba(245, 158, 11, 0.2);
+  --color-leave-soft: rgba(245, 158, 11, 0.14);
+  --color-leave-border: rgba(251, 191, 36, 0.32);
+  --color-leave-ink: #fcd34d;
+  --color-leave-solid: #d97706;
+
+  --color-danger: #f87171;
+  --color-danger-bg: rgba(239, 68, 68, 0.14);
+  --color-danger-border: rgba(248, 113, 113, 0.32);
+  --color-danger-ink: #fca5a5;
+
+  --color-warning: #fbbf24;
+  --color-warning-bg: rgba(245, 158, 11, 0.14);
+  --color-warning-border: rgba(251, 191, 36, 0.32);
+
+  --color-info: #38bdf8;
+  --color-info-bg: rgba(56, 189, 248, 0.14);
+  --color-info-border: rgba(56, 189, 248, 0.3);
+
+  --color-backdrop: rgba(2, 6, 14, 0.72);
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+  --focus-ring: 0 0 0 3px rgba(56, 189, 248, 0.32);
+}
